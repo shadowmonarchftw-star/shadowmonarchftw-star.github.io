@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resiliencia, developer</title>
-<meta name="claude:search" content="A one-page developer portfolio for Resiliencia (ShadowMonarch on GitHub). It lists open-source projects built in Nepal: a fuel price dashboard, a flood early-warning bot, a weather and rain tracker, NEPSE market data, a Mero Share browser extension, a Nepali forms toolkit and two macOS utilities. Crimson and royal blue poster style with a mountain illustration.">
-<meta name="description" content="Open-source tools for Nepal: fuel prices, flood alerts, weather, NEPSE data, Nepali forms and Mac utilities.">
+<meta name="claude:search" content="A one-page developer portfolio for Resiliencia (ShadowMonarch on GitHub). It lists open-source projects built in Nepal: a weather and rain tracker, NEPSE market data, a Mero Share browser extension, a Nepali forms toolkit and a desktop monitor for AI coding agents. Crimson and royal blue poster style with a mountain illustration.">
+<meta name="description" content="Open-source tools for Nepal: weather and rain tracking, NEPSE data, Nepali forms and a monitor for AI coding agents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -62,7 +62,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header><div class="wrap">
   <div>
     <h1>I build free, open tools for Nepal.</h1>
-    <p>Fuel prices, flood warnings, weather, NEPSE market data and Nepali paperwork, all as small static sites and scheduled jobs that cost nothing to run. Plus a couple of Mac utilities for working with AI coding agents.</p>
+    <p>Weather and rain tracking, NEPSE market data and Nepali paperwork, all as small static sites and tools that cost nothing to run. Plus a desktop monitor for working with AI coding agents.</p>
     <div class="btns"><a class="btn" href="#work">See the projects</a><a class="btn o" href="https://github.com/shadowmonarchftw-star">GitHub profile</a></div>
   </div>
   <svg viewBox="0 0 600 340" role="img" aria-label="Himalayan peaks over a river valley, with data points along the river">
@@ -74,7 +74,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <path d="M0,320 C90,300 150,330 240,305 S400,290 470,312 S560,320 600,305" fill="none" stroke="#7fb2ff" stroke-width="7" stroke-linecap="round"/>
     <g fill="#fff"><circle cx="110" cy="309" r="7"/><circle cx="250" cy="303" r="7"/><circle cx="420" cy="300" r="7"/><circle cx="545" cy="314" r="7"/></g>
     <g stroke="#fff" stroke-width="2" opacity=".75"><line x1="110" y1="302" x2="110" y2="272"/><line x1="250" y1="296" x2="250" y2="262"/><line x1="420" y1="293" x2="420" y2="268"/></g>
-    <g fill="#fff" font-family="Inter,sans-serif" font-size="15" font-weight="600"><text x="94" y="266">gauge</text><text x="236" y="256">rain</text><text x="406" y="262">fuel</text></g>
+    <g fill="#fff" font-family="Inter,sans-serif" font-size="15" font-weight="600"><text x="94" y="266">river</text><text x="236" y="256">rain</text><text x="396" y="262">NEPSE</text></g>
     <circle cx="520" cy="55" r="26" fill="#fff" opacity=".9"/>
   </svg>
 </div></header>
@@ -83,7 +83,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section id="work"><div class="wrap">
   <h2>Projects</h2>
-  <p class="lead">Everything here is public on GitHub. Most of it runs on GitHub Actions and GitHub Pages or Vercel, with no paid servers.</p>
+  <p class="lead">Everything here is public on GitHub. Most of it runs on free hosting like Vercel and GitHub, with no paid servers.</p>
   <div class="grid" id="grid"></div>
 </div></section>
 
@@ -93,7 +93,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="how">
     <div><h3>Free to run</h3><p>Static pages, scheduled GitHub Actions and free hosting tiers, so a project keeps working without a bill.</p></div>
     <div><h3>Bilingual where it matters</h3><p>Nepali and English side by side for the tools people in Nepal use every day.</p></div>
-    <div><h3>Cited and honest</h3><p>Data comes from named public sources, and the fallbacks say what they do and don't update.</p></div>
+    <div><h3>Cited and honest</h3><p>Data comes from named public sources, and each tool says plainly what it covers and what it leaves out.</p></div>
   </div>
 </div></section>
 
@@ -103,18 +103,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 {
 const gh='https://github.com/shadowmonarchftw-star/';
 const P=[
- {n:'Fuel Info Nepal',r:'InfoNp',d:'Bilingual dashboard for LPG, petrol and diesel prices and supply in Nepal. A daily job re-fetches Nepal Oil Corporation prices, with cited fallbacks when its site is unreachable.',t:['JavaScript','GitHub Actions','GitHub Pages'],live:'https://shadowmonarchftw-star.github.io/InfoNp/'},
- {n:'NpFloodBot',r:'NpFloodBot',d:'Flood early-warning system for Nepal river basins. Combines river gauges and upstream rainfall, sends bilingual Telegram alerts and publishes GeoJSON and RSS feeds.',t:['Python','Gemini Flash','Telegram'],live:'https://shadowmonarchftw-star.github.io/NpFloodBot/'},
  {n:'Nepal Weather & Rain',r:'NepalWeatherAndRain',d:'Tracks Bay of Bengal systems and rainfall, river discharge and landslide risk across all 7 provinces and 77 districts, with a live radar map.',t:['TypeScript','Leaflet','Vercel'],live:'https://nepal-weather-and-rain.vercel.app'},
  {n:'OpenNivedan',r:'opennivedan',d:'Static toolkit of 21 ready-to-print Nepali forms and letters, with a custom letter builder, B.S. calendar converter and an offline Roman to Nepali typing tool.',t:['TypeScript','PWA','Vercel'],live:'https://opennivedan.vercel.app'},
  {n:'Mero Share Tracker',r:'meroshare-analytics',d:'Privacy-first browser extension for Mero Share: live portfolio analytics, a NEPSE tax and fee engine, and a combined view of family accounts.',t:['TypeScript','Preact','Chrome MV3']},
  {n:'NEPSE history data',r:'nepse-history-data',d:'Daily OHLCV history for 396 NEPSE symbols from 2019 to 2026, plus the composite and sector indices, as plain JSON files.',t:['JavaScript','Open data']},
- {n:'AI Island',r:'ai-island',d:'Notch and menu-bar monitor for AI coding agents. Approve Claude Code, Codex, Gemini, Cursor and OpenCode permission requests without leaving your work. Fully local.',t:['Swift','macOS','Windows']},
- {n:'Nock',r:'nock-macos',d:'Native side-notch for Mac that shows usage limits for Claude, Codex, Grok, Gemini and Cursor, read from local CLI data.',t:['Swift','AppKit','macOS']}
+ {n:'AI Island',r:'ai-island',d:'Notch and menu-bar monitor for AI coding agents. Approve Claude Code, Codex, Gemini, Cursor and OpenCode permission requests without leaving your work. Fully local.',t:['Swift','macOS','Windows']}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('grid').innerHTML=P.map(p=>`<article class="card"><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p><div class="tags">${p.t.map(x=>`<i>${esc(x)}</i>`).join('')}</div><div class="links">${p.live?`<a class="live" href="${p.live}">Live site</a>`:''}<a href="${gh+p.r}">Code</a></div></article>`).join('');
-const S=[[P.length,'public projects'],[4,'live sites'],[396,'NEPSE symbols in the dataset'],[77,'districts in the weather tracker']];
+const S=[[P.length,'public projects'],[2,'live sites'],[396,'NEPSE symbols in the dataset'],[77,'districts in the weather tracker']];
 document.getElementById('stats').innerHTML=S.map(([b,s])=>`<div><b>${b}</b><small>${s}</small></div>`).join('');
 }
 </script>
